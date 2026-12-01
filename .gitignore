@@ -1,0 +1,7 @@
+# Bản ghi âm phỏng vấn — chứa giọng nói/thông tin cá nhân, KHÔNG đẩy lên repo public
+evidence/recordings/*
+!evidence/recordings/.gitkeep
+
+# Cấu hình cục bộ
+.claude/settings.local.json
+.vscode/
