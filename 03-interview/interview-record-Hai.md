@@ -36,8 +36,8 @@
 | Sát ngày nộp mới phát hiện sót phần kết luận vì hiểu nhầm là chỉ bàn sơ qua chứ chưa chốt *(lời kể gián tiếp về [bạn A])*. | 01:03–01:14, 01:49–02:02 | PH2a (lẫn bàn/chốt) | Mạnh lên |
 | Sự cố được kể xuất phát từ việc lẫn giữa bàn sơ với đã chốt chứ không phải do quên. | 01:03–01:14, 01:49–02:02 | A3 (do quên) | Không rõ |
 | P1 nhắn thẳng vào nhóm Zalo tag tên hỏi lại ai nhận phần nào (fact không cho thấy chuyện "trôi tin"). | 02:09–02:17 | PH1a (ngại nhắc) | Yếu đi |
-| Khi sát hạn phát hiện slide kết luận trống, P1 phải tự tổng hợp từ các slide trên để làm bù. | 01:23–01:36 | PH1 (gánh việc thay) | Mạnh lên |
-| Lúc được nhóm trưởng nhắn nhắc, P1 đang làm dở chứ không phải quên việc. | 02:25–02:37 | A3 (do quên) | Yếu đi |
+| Khi sát hạn phát hiện slide kết luận trống, P1 tự tổng hợp từ các slide trên để làm bù (hệ quả của việc hiểu nhầm bàn/chốt; P1 là thành viên nên chưa rõ phía nhóm trưởng có ngại nhắc hay không). | 01:23–01:36 | PH1a (ngại nhắc / gánh việc thay) | Không rõ |
+| Lúc được nhóm trưởng nhắn hỏi, P1 đang làm dở trước hạn chứ chưa phải tình huống trễ việc, nên chưa đủ căn cứ về nguyên nhân trễ. | 02:25–02:37 | A3 (trễ do quên) | Không rõ |
 | Ở tình huống này là nhóm trưởng nhắn riêng chứ chưa phải nhắc tự động hoặc nhắc công khai. | 02:25–02:37 | A6 (nhắc tự động / công khai) | Không rõ |
 
 ## C. Tín hiệu cần cảnh giác

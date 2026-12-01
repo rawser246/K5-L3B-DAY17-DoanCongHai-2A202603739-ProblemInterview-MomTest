@@ -1,6 +1,6 @@
 # Chặng 1 · Nháp cá nhân (viết TRƯỚC khi nhóm hội tụ)
 
-**Người viết:** Lam (MSSV: …………) · **Thời gian:** ~20'
+**Người viết:** Bùi Văn Lâm (MSSV: 2A202603400) · **Thời gian:** ~20'
 
 > Viết độc lập, **chưa đọc** nháp của thành viên khác trong nhóm.
 
