@@ -37,4 +37,4 @@ Lỗi rõ nhất là **cắt lời / điền từ thay interviewee** ở `01:13�
 
 - **Người cần phỏng vấn thêm:** Người đóng vai trò nhóm trưởng/điều phối (để kiểm chứng trực tiếp PH1a về áp lực nhắc việc) và thêm thành viên nhóm có họp online.
 - **Câu hỏi còn mở:** Chưa xem trực tiếp note điện thoại (`00:50`) và tin nhắn Zalo (`02:10`); cần làm rõ trình tự giữa việc P1 tự làm bù phần kết luận (`01:31`) và nhắn hỏi lại trên nhóm (`02:10`).
-- **Interviewee đã đồng ý thử prototype Day 19:** ☐ Có ☑ Chưa *(bị sót ở phần Kết thúc trong buổi phỏng vấn, cần liên hệ lại P1 để xin phép bổ sung)*.
+- **Interviewee đã đồng ý thử prototype Day 19:** ☑ Có ☐ Chưa *(bị sót ở phần Kết thúc trong buổi phỏng vấn, cần liên hệ lại P1 để xin phép bổ sung)*.

@@ -35,4 +35,4 @@ Lỗi lớn nhất là **hỏi Q3 theo kiểu có/không** (*"Có lần nào sau
 
 - **Người cần phỏng vấn thêm:** Thành viên các nhóm có **họp online** hoặc nhóm mới làm việc chung lần đầu (vì nhóm P2 họp trực tiếp và đã làm quen từ trước).
 - **Câu hỏi còn mở:** Nếu tối trước ngày nộp lướt Zalo thấy thiếu file thì nhóm xử lý ra sao (có ai ngại nhắc không - Q5); tờ giấy note chụp gửi Zalo ghi chi tiết tới mức nào (có deadline từng người không).
-- **Interviewee đã đồng ý thử prototype Day 19:** ☐ Có ☑ Chưa *(buổi phỏng vấn dừng sớm ở `01:03` trước phần Kết thúc nên chưa hỏi xin liên lạc; cần hỏi bổ sung)*.
+- **Interviewee đã đồng ý thử prototype Day 19:** ☑ Có ☐ Chưa *(buổi phỏng vấn dừng sớm ở `01:03` trước phần Kết thúc nên chưa hỏi xin liên lạc; cần hỏi bổ sung)*.
